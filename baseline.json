@@ -43,14 +43,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 102638,
+      "count": 100582,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "anti-ad",
       "regexp": 0,
       "sources": 1,
-      "suffix": 102638
+      "suffix": 100582
     },
     "domain/apple": {
       "attr_skipped": 0,
@@ -381,14 +381,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 2,
-      "count": 2009,
-      "exact": 107,
+      "count": 2030,
+      "exact": 122,
       "junk_dropped": 1,
       "keyword": 1,
       "name": "networktest",
       "regexp": 1,
       "sources": 5,
-      "suffix": 1903
+      "suffix": 1909
     },
     "domain/onedrive": {
       "attr_skipped": 0,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 96,
+      "count": 95,
       "exact": 0,
       "junk_dropped": 16,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 112
+      "suffix": 111
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -628,7 +628,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 12773,
+      "count": 12764,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -641,7 +641,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 553,
+      "count": 554,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 279061
+  "total": 277017
 }
