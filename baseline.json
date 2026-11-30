@@ -212,14 +212,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 7,
-      "count": 940,
+      "count": 941,
       "exact": 62,
       "junk_dropped": 0,
       "keyword": 4,
       "name": "games",
       "regexp": 3,
       "sources": 3,
-      "suffix": 878
+      "suffix": 879
     },
     "domain/games-cn": {
       "attr_skipped": 15,
@@ -446,14 +446,14 @@
       "attr_skipped": 1658,
       "behavior": "domain",
       "classical": 151,
-      "count": 24173,
+      "count": 24174,
       "exact": 97,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
       "regexp": 151,
       "sources": 3,
-      "suffix": 26475
+      "suffix": 26476
     },
     "domain/samsung": {
       "attr_skipped": 0,
@@ -565,12 +565,12 @@
       "classical": 0,
       "count": 95,
       "exact": 0,
-      "junk_dropped": 16,
+      "junk_dropped": 15,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 111
+      "suffix": 110
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 3982,
+      "count": 3976,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 277017
+  "total": 277013
 }
