@@ -1,7 +1,7 @@
 {
   "categories": {
     "domain/ads": {
-      "attr_skipped": 9147,
+      "attr_skipped": 9153,
       "behavior": "domain",
       "classical": 1,
       "count": 905,
@@ -56,17 +56,17 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 1454,
-      "exact": 48,
+      "count": 1426,
+      "exact": 11,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "apple",
       "regexp": 0,
       "sources": 1,
-      "suffix": 1406
+      "suffix": 1415
     },
     "domain/apple-cn": {
-      "attr_skipped": 1401,
+      "attr_skipped": 1406,
       "behavior": "domain",
       "classical": 0,
       "count": 244,
@@ -118,30 +118,30 @@
       "suffix": 67
     },
     "domain/cn": {
-      "attr_skipped": 494,
+      "attr_skipped": 495,
       "behavior": "domain",
       "classical": 12,
-      "count": 110441,
+      "count": 110442,
       "exact": 11,
       "junk_dropped": 65,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 110495
+      "suffix": 110496
     },
     "domain/cn-lite": {
-      "attr_skipped": 494,
+      "attr_skipped": 495,
       "behavior": "domain",
       "classical": 3,
-      "count": 6304,
+      "count": 6305,
       "exact": 13,
       "junk_dropped": 3,
       "keyword": 0,
       "name": "cn-lite",
       "regexp": 3,
       "sources": 3,
-      "suffix": 6294
+      "suffix": 6295
     },
     "domain/discord": {
       "attr_skipped": 0,
@@ -446,14 +446,14 @@
       "attr_skipped": 1658,
       "behavior": "domain",
       "classical": 151,
-      "count": 24174,
+      "count": 24175,
       "exact": 97,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
       "regexp": 151,
       "sources": 3,
-      "suffix": 26476
+      "suffix": 26477
     },
     "domain/samsung": {
       "attr_skipped": 0,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 95,
+      "count": 99,
       "exact": 0,
-      "junk_dropped": 15,
+      "junk_dropped": 14,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 110
+      "suffix": 113
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -667,7 +667,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 93,
+      "count": 92,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 3976,
+      "count": 3921,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 277013
+  "total": 276936
 }
