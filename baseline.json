@@ -1,7 +1,7 @@
 {
   "categories": {
     "domain/ads": {
-      "attr_skipped": 9164,
+      "attr_skipped": 9166,
       "behavior": "domain",
       "classical": 1,
       "count": 905,
@@ -17,14 +17,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 2,
-      "count": 237,
+      "count": 239,
       "exact": 34,
       "junk_dropped": 0,
       "keyword": 1,
       "name": "ai",
       "regexp": 1,
       "sources": 2,
-      "suffix": 203
+      "suffix": 205
     },
     "domain/anthropic": {
       "attr_skipped": 0,
@@ -43,14 +43,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 100604,
+      "count": 101242,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "anti-ad",
       "regexp": 0,
       "sources": 1,
-      "suffix": 100604
+      "suffix": 101242
     },
     "domain/apple": {
       "attr_skipped": 0,
@@ -118,30 +118,30 @@
       "suffix": 67
     },
     "domain/cn": {
-      "attr_skipped": 495,
+      "attr_skipped": 498,
       "behavior": "domain",
       "classical": 12,
-      "count": 110456,
+      "count": 110357,
       "exact": 11,
       "junk_dropped": 65,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 110510
+      "suffix": 110411
     },
     "domain/cn-lite": {
-      "attr_skipped": 495,
+      "attr_skipped": 498,
       "behavior": "domain",
       "classical": 3,
-      "count": 6385,
+      "count": 6382,
       "exact": 13,
       "junk_dropped": 3,
       "keyword": 0,
       "name": "cn-lite",
       "regexp": 3,
       "sources": 3,
-      "suffix": 6375
+      "suffix": 6372
     },
     "domain/discord": {
       "attr_skipped": 0,
@@ -238,14 +238,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 4368,
+      "count": 4371,
       "exact": 0,
       "junk_dropped": 97,
       "keyword": 0,
       "name": "gfw",
       "regexp": 0,
       "sources": 2,
-      "suffix": 4465
+      "suffix": 4468
     },
     "domain/github": {
       "attr_skipped": 0,
@@ -407,14 +407,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 1,
-      "count": 24,
-      "exact": 10,
+      "count": 28,
+      "exact": 12,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "openai",
       "regexp": 1,
       "sources": 2,
-      "suffix": 14
+      "suffix": 16
     },
     "domain/primevideo": {
       "attr_skipped": 0,
@@ -443,17 +443,17 @@
       "suffix": 125
     },
     "domain/proxy": {
-      "attr_skipped": 1658,
+      "attr_skipped": 1660,
       "behavior": "domain",
       "classical": 151,
-      "count": 24178,
+      "count": 24183,
       "exact": 97,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
       "regexp": 151,
       "sources": 3,
-      "suffix": 26480
+      "suffix": 26485
     },
     "domain/samsung": {
       "attr_skipped": 0,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 103,
+      "count": 102,
       "exact": 0,
       "junk_dropped": 15,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 118
+      "suffix": 117
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -628,7 +628,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 13342,
+      "count": 13351,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -641,7 +641,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 548,
+      "count": 545,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -680,7 +680,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 1101,
+      "count": 1102,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 277623
+  "total": 278179
 }
