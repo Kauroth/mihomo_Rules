@@ -43,14 +43,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 101242,
+      "count": 102495,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "anti-ad",
       "regexp": 0,
       "sources": 1,
-      "suffix": 101242
+      "suffix": 102495
     },
     "domain/apple": {
       "attr_skipped": 0,
@@ -121,14 +121,14 @@
       "attr_skipped": 498,
       "behavior": "domain",
       "classical": 12,
-      "count": 109676,
+      "count": 108999,
       "exact": 11,
       "junk_dropped": 64,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 109729
+      "suffix": 109052
     },
     "domain/cn-lite": {
       "attr_skipped": 498,
@@ -641,7 +641,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 547,
+      "count": 549,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 3922,
+      "count": 3927,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 277528
+  "total": 278111
 }
