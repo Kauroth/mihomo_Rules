@@ -1,30 +1,30 @@
 {
   "categories": {
     "domain/ads": {
-      "attr_skipped": 9166,
+      "attr_skipped": 9169,
       "behavior": "domain",
       "classical": 1,
-      "count": 905,
+      "count": 911,
       "exact": 155,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "ads",
       "regexp": 1,
       "sources": 1,
-      "suffix": 750
+      "suffix": 756
     },
     "domain/ai": {
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 2,
-      "count": 239,
+      "count": 241,
       "exact": 34,
       "junk_dropped": 0,
       "keyword": 1,
       "name": "ai",
       "regexp": 1,
       "sources": 2,
-      "suffix": 205
+      "suffix": 207
     },
     "domain/anthropic": {
       "attr_skipped": 0,
@@ -134,14 +134,14 @@
       "attr_skipped": 498,
       "behavior": "domain",
       "classical": 3,
-      "count": 6382,
+      "count": 6381,
       "exact": 13,
       "junk_dropped": 3,
       "keyword": 0,
       "name": "cn-lite",
       "regexp": 3,
       "sources": 3,
-      "suffix": 6372
+      "suffix": 6371
     },
     "domain/discord": {
       "attr_skipped": 0,
@@ -199,14 +199,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 485,
-      "exact": 429,
+      "count": 482,
+      "exact": 428,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "fakeip-filter",
       "regexp": 0,
       "sources": 3,
-      "suffix": 56
+      "suffix": 54
     },
     "domain/games": {
       "attr_skipped": 0,
@@ -446,8 +446,8 @@
       "attr_skipped": 1660,
       "behavior": "domain",
       "classical": 151,
-      "count": 24189,
-      "exact": 97,
+      "count": 24191,
+      "exact": 99,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 3927,
+      "count": 3984,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 278111
+  "total": 278174
 }
