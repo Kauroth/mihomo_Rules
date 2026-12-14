@@ -43,14 +43,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 103571,
+      "count": 101963,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "anti-ad",
       "regexp": 0,
       "sources": 1,
-      "suffix": 103571
+      "suffix": 101963
     },
     "domain/apple": {
       "attr_skipped": 0,
@@ -121,14 +121,14 @@
       "attr_skipped": 498,
       "behavior": "domain",
       "classical": 12,
-      "count": 108845,
+      "count": 108807,
       "exact": 11,
       "junk_dropped": 64,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 108898
+      "suffix": 108860
     },
     "domain/cn-lite": {
       "attr_skipped": 498,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 101,
+      "count": 104,
       "exact": 0,
-      "junk_dropped": 15,
+      "junk_dropped": 16,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 116
+      "suffix": 120
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 279130
+  "total": 277487
 }
