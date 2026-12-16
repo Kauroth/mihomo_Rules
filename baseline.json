@@ -121,14 +121,14 @@
       "attr_skipped": 498,
       "behavior": "domain",
       "classical": 12,
-      "count": 108807,
+      "count": 108764,
       "exact": 11,
       "junk_dropped": 64,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 108860
+      "suffix": 108817
     },
     "domain/cn-lite": {
       "attr_skipped": 498,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 105,
+      "count": 103,
       "exact": 0,
-      "junk_dropped": 16,
+      "junk_dropped": 17,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 121
+      "suffix": 120
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -628,7 +628,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 13354,
+      "count": 13359,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -667,7 +667,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 92,
+      "count": 33,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -680,7 +680,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 1104,
+      "count": 1103,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 4015,
+      "count": 4021,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 277511
+  "total": 277417
 }
