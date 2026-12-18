@@ -121,14 +121,14 @@
       "attr_skipped": 498,
       "behavior": "domain",
       "classical": 12,
-      "count": 108593,
+      "count": 108565,
       "exact": 13,
       "junk_dropped": 60,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 108640
+      "suffix": 108612
     },
     "domain/cn-lite": {
       "attr_skipped": 498,
@@ -238,14 +238,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 4374,
+      "count": 4376,
       "exact": 0,
-      "junk_dropped": 97,
+      "junk_dropped": 98,
       "keyword": 0,
       "name": "gfw",
       "regexp": 0,
       "sources": 2,
-      "suffix": 4471
+      "suffix": 4474
     },
     "domain/github": {
       "attr_skipped": 0,
@@ -446,14 +446,14 @@
       "attr_skipped": 1665,
       "behavior": "domain",
       "classical": 151,
-      "count": 24206,
+      "count": 24207,
       "exact": 99,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
       "regexp": 151,
       "sources": 3,
-      "suffix": 26506
+      "suffix": 26507
     },
     "domain/samsung": {
       "attr_skipped": 0,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 106,
+      "count": 107,
       "exact": 0,
-      "junk_dropped": 16,
+      "junk_dropped": 17,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 122
+      "suffix": 124
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -628,7 +628,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 13350,
+      "count": 13320,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 4092,
+      "count": 4100,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 278185
+  "total": 278139
 }
