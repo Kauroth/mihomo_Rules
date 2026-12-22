@@ -43,14 +43,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 103647,
+      "count": 104623,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "anti-ad",
       "regexp": 0,
       "sources": 1,
-      "suffix": 103647
+      "suffix": 104623
     },
     "domain/apple": {
       "attr_skipped": 0,
@@ -121,14 +121,14 @@
       "attr_skipped": 498,
       "behavior": "domain",
       "classical": 12,
-      "count": 108473,
+      "count": 108427,
       "exact": 13,
       "junk_dropped": 60,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 108520
+      "suffix": 108474
     },
     "domain/cn-lite": {
       "attr_skipped": 498,
@@ -563,9 +563,9 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 104,
+      "count": 102,
       "exact": 0,
-      "junk_dropped": 15,
+      "junk_dropped": 17,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
@@ -628,7 +628,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 13323,
+      "count": 13328,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -680,7 +680,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 1103,
+      "count": 1105,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 4120,
+      "count": 4121,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 279025
+  "total": 279961
 }
