@@ -1,30 +1,30 @@
 {
   "categories": {
     "domain/ads": {
-      "attr_skipped": 9203,
+      "attr_skipped": 9201,
       "behavior": "domain",
       "classical": 1,
-      "count": 910,
-      "exact": 155,
+      "count": 904,
+      "exact": 163,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "ads",
       "regexp": 1,
       "sources": 1,
-      "suffix": 755
+      "suffix": 741
     },
     "domain/ai": {
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 2,
-      "count": 267,
+      "count": 268,
       "exact": 50,
       "junk_dropped": 0,
       "keyword": 1,
       "name": "ai",
       "regexp": 1,
       "sources": 2,
-      "suffix": 217
+      "suffix": 218
     },
     "domain/anthropic": {
       "attr_skipped": 0,
@@ -69,8 +69,8 @@
       "attr_skipped": 1406,
       "behavior": "domain",
       "classical": 0,
-      "count": 245,
-      "exact": 165,
+      "count": 246,
+      "exact": 166,
       "junk_dropped": 1,
       "keyword": 0,
       "name": "apple-cn",
@@ -118,30 +118,30 @@
       "suffix": 67
     },
     "domain/cn": {
-      "attr_skipped": 498,
+      "attr_skipped": 504,
       "behavior": "domain",
       "classical": 12,
-      "count": 108365,
+      "count": 108383,
       "exact": 13,
       "junk_dropped": 60,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 108412
+      "suffix": 108430
     },
     "domain/cn-lite": {
-      "attr_skipped": 498,
+      "attr_skipped": 504,
       "behavior": "domain",
       "classical": 3,
-      "count": 6389,
+      "count": 6410,
       "exact": 13,
       "junk_dropped": 3,
       "keyword": 0,
       "name": "cn-lite",
       "regexp": 3,
       "sources": 3,
-      "suffix": 6379
+      "suffix": 6400
     },
     "domain/discord": {
       "attr_skipped": 0,
@@ -212,14 +212,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 7,
-      "count": 963,
+      "count": 964,
       "exact": 63,
       "junk_dropped": 0,
       "keyword": 4,
       "name": "games",
       "regexp": 3,
       "sources": 3,
-      "suffix": 900
+      "suffix": 901
     },
     "domain/games-cn": {
       "attr_skipped": 15,
@@ -250,13 +250,13 @@
     "domain/github": {
       "attr_skipped": 0,
       "behavior": "domain",
-      "classical": 0,
-      "count": 60,
-      "exact": 29,
+      "classical": 1,
+      "count": 40,
+      "exact": 9,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "github",
-      "regexp": 0,
+      "regexp": 1,
       "sources": 1,
       "suffix": 31
     },
@@ -277,17 +277,17 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 2,
-      "count": 865,
+      "count": 866,
       "exact": 19,
       "junk_dropped": 1,
       "keyword": 0,
       "name": "google",
       "regexp": 2,
       "sources": 2,
-      "suffix": 847
+      "suffix": 848
     },
     "domain/google-cn": {
-      "attr_skipped": 1030,
+      "attr_skipped": 1031,
       "behavior": "domain",
       "classical": 2,
       "count": 121,
@@ -341,18 +341,18 @@
     "domain/microsoft": {
       "attr_skipped": 0,
       "behavior": "domain",
-      "classical": 0,
-      "count": 641,
+      "classical": 1,
+      "count": 644,
       "exact": 17,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "microsoft",
-      "regexp": 0,
+      "regexp": 1,
       "sources": 1,
-      "suffix": 624
+      "suffix": 627
     },
     "domain/microsoft-cn": {
-      "attr_skipped": 578,
+      "attr_skipped": 560,
       "behavior": "domain",
       "classical": 0,
       "count": 189,
@@ -443,17 +443,17 @@
       "suffix": 125
     },
     "domain/proxy": {
-      "attr_skipped": 1666,
+      "attr_skipped": 1671,
       "behavior": "domain",
-      "classical": 151,
-      "count": 24310,
+      "classical": 152,
+      "count": 24315,
       "exact": 99,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
-      "regexp": 151,
+      "regexp": 152,
       "sources": 3,
-      "suffix": 26610
+      "suffix": 26615
     },
     "domain/samsung": {
       "attr_skipped": 0,
@@ -563,14 +563,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 101,
+      "count": 104,
       "exact": 0,
-      "junk_dropped": 15,
+      "junk_dropped": 16,
       "keyword": 0,
       "name": "trackerslist",
       "regexp": 0,
       "sources": 3,
-      "suffix": 116
+      "suffix": 120
     },
     "domain/twitter": {
       "attr_skipped": 0,
@@ -628,7 +628,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 13326,
+      "count": 13323,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -641,7 +641,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 549,
+      "count": 548,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 4108,
+      "count": 4109,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 282674
+  "total": 282699
 }
