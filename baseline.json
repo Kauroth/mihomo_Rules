@@ -1,7 +1,7 @@
 {
   "categories": {
     "domain/ads": {
-      "attr_skipped": 9203,
+      "attr_skipped": 9213,
       "behavior": "domain",
       "classical": 1,
       "count": 905,
@@ -43,14 +43,14 @@
       "attr_skipped": 0,
       "behavior": "domain",
       "classical": 0,
-      "count": 107274,
+      "count": 108691,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "anti-ad",
       "regexp": 0,
       "sources": 1,
-      "suffix": 107274
+      "suffix": 108691
     },
     "domain/apple": {
       "attr_skipped": 0,
@@ -118,30 +118,30 @@
       "suffix": 67
     },
     "domain/cn": {
-      "attr_skipped": 504,
+      "attr_skipped": 505,
       "behavior": "domain",
       "classical": 12,
-      "count": 108383,
+      "count": 108430,
       "exact": 13,
       "junk_dropped": 60,
       "keyword": 9,
       "name": "cn",
       "regexp": 3,
       "sources": 5,
-      "suffix": 108430
+      "suffix": 108477
     },
     "domain/cn-lite": {
-      "attr_skipped": 504,
+      "attr_skipped": 505,
       "behavior": "domain",
       "classical": 3,
-      "count": 6412,
+      "count": 6518,
       "exact": 13,
       "junk_dropped": 3,
       "keyword": 0,
       "name": "cn-lite",
       "regexp": 3,
       "sources": 3,
-      "suffix": 6402
+      "suffix": 6508
     },
     "domain/discord": {
       "attr_skipped": 0,
@@ -225,14 +225,14 @@
       "attr_skipped": 15,
       "behavior": "domain",
       "classical": 1,
-      "count": 449,
+      "count": 451,
       "exact": 87,
       "junk_dropped": 0,
       "keyword": 0,
       "name": "games-cn",
       "regexp": 1,
       "sources": 5,
-      "suffix": 362
+      "suffix": 364
     },
     "domain/gfw": {
       "attr_skipped": 0,
@@ -446,14 +446,14 @@
       "attr_skipped": 1672,
       "behavior": "domain",
       "classical": 152,
-      "count": 24321,
+      "count": 24322,
       "exact": 99,
       "junk_dropped": 2399,
       "keyword": 0,
       "name": "proxy",
       "regexp": 152,
       "sources": 3,
-      "suffix": 26621
+      "suffix": 26622
     },
     "domain/samsung": {
       "attr_skipped": 0,
@@ -693,7 +693,7 @@
       "attr_skipped": 0,
       "behavior": "ipcidr",
       "classical": 0,
-      "count": 4112,
+      "count": 4113,
       "exact": 0,
       "junk_dropped": 0,
       "keyword": 0,
@@ -729,5 +729,5 @@
       "suffix": 0
     }
   },
-  "total": 282708
+  "total": 284282
 }
